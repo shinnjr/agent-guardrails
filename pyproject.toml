@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-guardrails"
+version = "1.0.0"
+description = "Mechanical safety rails, quota guard, cross-agent repo locks, live chat status badges, and inbox triage for AI coding agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agent-guardrails = "agent_guardrails.cli:main"
+safety-gate = "agent_guardrails.safety_gate:main"
+quota-guard = "agent_guardrails.quota_guard:main"
+repo-lock = "agent_guardrails.repo_lock:main"
+ceo-inbox = "agent_guardrails.ceo_inbox:main"
+chat-badges = "agent_guardrails.chat_badges:main"
+post-edit-lint = "agent_guardrails.post_edit_lint:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,25 @@
+{
+  "protected_paths": [
+    "~/data",
+    "~/archive",
+    "~/.ssh",
+    "~/.aws"
+  ],
+  "blocked_commands": [],
+  "dev_roots": [
+    "~/dev"
+  ],
+  "conserve_lite_subagents": [
+    "research",
+    "reviewer",
+    "auditor"
+  ],
+  "force_flash_builtins": [
+    "self",
+    "research",
+    "browser"
+  ],
+  "untouched_subagents": [
+    "image-generator"
+  ]
+}
