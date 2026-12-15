@@ -7,7 +7,7 @@ name = "agent-guardrails"
 version = "1.0.0"
 description = "Mechanical safety rails, quota guard, cross-agent repo locks, live chat status badges, and inbox triage for AI coding agents"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "All Rights Reserved" }
 requires-python = ">=3.11"
 dependencies = []
 
